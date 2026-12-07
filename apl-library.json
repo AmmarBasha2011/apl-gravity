@@ -1,0 +1,20 @@
+{
+  "name": "gravity",
+  "package": "gravity",
+  "version": "1.0.0",
+  "title": "مكتبة gravity — مكتبة gravity للغة APL للغة APL",
+  "description": "مكتبة gravity للغة APL. كلمات عربية للغة APL تلف حزمة gravity.",
+  "entry": "gravity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gravity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gravity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gravity"
+}
