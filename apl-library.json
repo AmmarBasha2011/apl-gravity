@@ -3,7 +3,7 @@
  "package": "gravity",
  "version": "1.0.0",
  "title": "مكتبة gravity للغة APL",
- "description": "مكتبة gravity للغة APL. كلمات عربية للغة APL تلف حزمة gravity.",
+ "description": "إدارة خوادم Galaxy من سطر الأوامر بأسماء عربية: إعدادات الخدمات ومعالجاتها.",
  "entry": "gravity_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
